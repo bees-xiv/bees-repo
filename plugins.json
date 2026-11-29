@@ -13,7 +13,7 @@
   },
   {
     "name": "AutoDuty",
-    "version": "0.0.0.400",
+    "version": "0.0.0.401",
     "repo": "https://puni.sh/api/repository/erdelf",
     "projectRoot": "./AutoDuty"
   },
@@ -134,7 +134,7 @@
   },
   {
     "name": "LaciSynchroni",
-    "version": "2.0.19.0",
+    "version": "2.0.20.0",
     "repo": "https://raw.githubusercontent.com/LaciSynchroni/repo/main/plogonmaster.json",
     "projectRoot": "./LaciSynchroni"
   },
@@ -281,7 +281,7 @@
   },
   {
     "name": "XivVoices",
-    "version": "1.6.0.6",
+    "version": "1.6.0.7",
     "repo": "https://xivv.keifufu.dev/repo",
     "projectRoot": "./XivVoices"
   }
