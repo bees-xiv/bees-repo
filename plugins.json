@@ -96,14 +96,14 @@
   },
   {
     "name": "HaselDebug",
-    "version": "1.76.0.0",
+    "version": "1.76.1.0",
     "repo": "https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json",
     "projectRoot": "./HaselDebug",
     "noVersionFlags": true
   },
   {
     "name": "HaselTweaks",
-    "version": "50.0.5.0",
+    "version": "50.0.6.0",
     "repo": "https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json",
     "projectRoot": "./HaselTweaks",
     "noVersionFlags": true
@@ -128,7 +128,7 @@
   },
   {
     "name": "IINACT",
-    "version": "2.10.3.12",
+    "version": "2.10.4.0",
     "repo": "https://raw.githubusercontent.com/marzent/IINACT/main/repo.json",
     "projectRoot": "./IINACT"
   },
@@ -146,7 +146,7 @@
   },
   {
     "name": "Lifestream",
-    "version": "2.6.0.13",
+    "version": "2.6.1.0",
     "repo": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json",
     "projectRoot": "./Lifestream"
   },
