@@ -189,7 +189,7 @@
   },
   {
     "name": "Orbwalker",
-    "version": "1.0.1.10",
+    "version": "1.0.1.11",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./Orbwalker"
   },
@@ -201,7 +201,7 @@
   },
   {
     "name": "PandorasBox",
-    "version": "1.6.4.9",
+    "version": "1.6.4.11",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./PandorasBox"
   },
