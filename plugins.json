@@ -13,7 +13,7 @@
   },
   {
     "name": "AutoDuty",
-    "version": "0.0.0.401",
+    "version": "0.0.0.402",
     "repo": "https://puni.sh/api/repository/erdelf",
     "projectRoot": "./AutoDuty"
   },
@@ -37,7 +37,7 @@
   },
   {
     "name": "BossMod",
-    "version": "7.5.8.5",
+    "version": "7.5.8.14",
     "repo": "https://puni.sh/api/repository/veyn",
     "projectRoot": "./BossMod",
     "branch": "testing",
