@@ -82,13 +82,13 @@
   },
   {
     "name": "ProjectGagSpeak",
-    "version": "0.0.0.0",
+    "version": "2.2.5.0",
     "repo": "https://raw.githubusercontent.com/Project-GagSpeak/repo/main/projectgagspeak.json",
     "projectRoot": "./ProjectGagSpeak"
   },
   {
     "name": "GatherBuddyReborn",
-    "version": "7.5.8.11",
+    "version": "7.5.8.12",
     "repo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
     "projectRoot": "./GatherBuddy",
     "csprojName": "GatherBuddy"
@@ -164,7 +164,7 @@
   },
   {
     "name": "Loci",
-    "version": "0.1.3.12",
+    "version": "0.1.3.13",
     "repo": "https://raw.githubusercontent.com/CordeliaMist/Loci/main/repo.json",
     "projectRoot": "./Loci"
   },
