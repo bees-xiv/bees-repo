@@ -88,7 +88,7 @@
   },
   {
     "name": "GatherBuddyReborn",
-    "version": "7.5.8.12",
+    "version": "7.5.8.14",
     "repo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
     "projectRoot": "./GatherBuddy",
     "csprojName": "GatherBuddy"
@@ -102,7 +102,7 @@
   },
   {
     "name": "HaselDebug",
-    "version": "1.76.1.0",
+    "version": "1.76.2.0",
     "repo": "https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json",
     "projectRoot": "./HaselDebug",
     "noVersionFlags": true
