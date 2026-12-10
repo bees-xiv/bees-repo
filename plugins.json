@@ -19,7 +19,7 @@
   },
   {
     "name": "AutoHook",
-    "version": "6.1.1.4",
+    "version": "6.1.1.5",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./AutoHook"
   },
@@ -88,7 +88,7 @@
   },
   {
     "name": "GatherBuddyReborn",
-    "version": "7.5.8.16",
+    "version": "7.5.8.18",
     "repo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
     "projectRoot": "./GatherBuddy",
     "csprojName": "GatherBuddy"
@@ -102,7 +102,7 @@
   },
   {
     "name": "HaselDebug",
-    "version": "1.76.2.0",
+    "version": "1.76.3.0",
     "repo": "https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json",
     "projectRoot": "./HaselDebug",
     "noVersionFlags": true
@@ -152,7 +152,7 @@
   },
   {
     "name": "Lifestream",
-    "version": "2.6.1.5",
+    "version": "2.6.1.6",
     "repo": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json",
     "projectRoot": "./Lifestream"
   },
