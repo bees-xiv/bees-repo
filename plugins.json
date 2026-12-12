@@ -94,7 +94,7 @@
   },
   {
     "name": "Lifestream",
-    "version": "2.6.1.8",
+    "version": "0.0.0.0",
     "repo": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json",
     "projectRoot": "./Lifestream"
   },
