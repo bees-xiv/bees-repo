@@ -7,7 +7,7 @@
   },
   {
     "name": "Artisan",
-    "version": "5.0.2.0",
+    "version": "5.0.3.0",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./Artisan"
   },
@@ -19,7 +19,7 @@
   },
   {
     "name": "AutoHook",
-    "version": "6.1.1.5",
+    "version": "6.1.1.6",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./AutoHook"
   },
@@ -37,7 +37,7 @@
   },
   {
     "name": "BossMod",
-    "version": "7.5.8.19",
+    "version": "7.5.8.23",
     "repo": "https://puni.sh/api/repository/veyn",
     "projectRoot": "./BossMod",
     "branch": "testing",
@@ -88,7 +88,7 @@
   },
   {
     "name": "GatherBuddyReborn",
-    "version": "7.5.8.19",
+    "version": "7.5.8.20",
     "repo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
     "projectRoot": "./GatherBuddy",
     "csprojName": "GatherBuddy"
@@ -152,7 +152,7 @@
   },
   {
     "name": "Lifestream",
-    "version": "2.6.1.6",
+    "version": "2.6.1.8",
     "repo": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json",
     "projectRoot": "./Lifestream"
   },
@@ -238,7 +238,7 @@
   },
   {
     "name": "Saucy",
-    "version": "2.2.1.0",
+    "version": "2.2.1.1",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./Saucy"
   },
