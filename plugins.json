@@ -9,46 +9,23 @@
     "name": "Artisan",
     "version": "5.0.3.0",
     "repo": "https://puni.sh/api/plugins",
-    "projectRoot": "./Artisan"
-  },
-  {
-    "name": "AutoDuty",
-    "version": "0.0.0.403",
-    "repo": "https://puni.sh/api/repository/erdelf",
-    "projectRoot": "./AutoDuty"
-  },
-  {
-    "name": "AutoHook",
-    "version": "6.1.1.6",
-    "repo": "https://puni.sh/api/plugins",
-    "projectRoot": "./AutoHook"
+    "projectRoot": "./Artisan",
+    "full": true
   },
   {
     "name": "AutoRetainer",
     "version": "4.6.2.27",
     "repo": "https://puni.sh/api/plugins",
-    "projectRoot": "./AutoRetainer"
-  },
-  {
-    "name": "BDTHPlugin",
-    "version": "1.7.4.2",
-    "repo": "https://raw.githubusercontent.com/LeonBlade/DalamudPlugins/main/repo.json",
-    "projectRoot": "./BDTHPlugin"
+    "projectRoot": "./AutoRetainer",
+    "full": true
   },
   {
     "name": "BossMod",
     "version": "7.5.8.23",
     "repo": "https://puni.sh/api/repository/veyn",
     "projectRoot": "./BossMod",
-    "branch": "testing",
-    "TODO": "remove testing branch",
-    "publish": true
-  },
-  {
-    "name": "Brio",
-    "version": "0.8.0.12",
-    "repo": "https://raw.githubusercontent.com/Etheirys/WorldOfEtheirys/main/repo.json",
-    "projectRoot": "./Brio"
+    "publish": true,
+    "full": true
   },
   {
     "name": "Cammy",
@@ -75,23 +52,12 @@
     "projectRoot": "./DailyDuty"
   },
   {
-    "name": "DisPlacePlugin",
-    "version": "7.5.1.0",
-    "repo": "https://raw.githubusercontent.com/Drakansoul/DisPlace/master/DisPlacePlugin.json",
-    "projectRoot": "./DisPlacePlugin"
-  },
-  {
-    "name": "ProjectGagSpeak",
-    "version": "2.2.5.0",
-    "repo": "https://raw.githubusercontent.com/Project-GagSpeak/repo/main/projectgagspeak.json",
-    "projectRoot": "./ProjectGagSpeak"
-  },
-  {
     "name": "GatherBuddyReborn",
     "version": "7.5.8.20",
     "repo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
     "projectRoot": "./GatherBuddy",
-    "csprojName": "GatherBuddy"
+    "csprojName": "GatherBuddy",
+    "full": true
   },
   {
     "name": "Glamourer",
@@ -121,34 +87,17 @@
     "projectRoot": "."
   },
   {
-    "name": "Hyperborea",
-    "version": "1.0.1.3",
-    "repo": "https://puni.sh/api/repository/kawaii",
-    "projectRoot": "./Hyperborea"
-  },
-  {
     "name": "ICE",
     "version": "1.0.0.7",
     "repo": "https://puni.sh/api/repository/ice",
-    "projectRoot": "./ICE"
+    "projectRoot": "./ICE",
+    "full": true
   },
   {
     "name": "IINACT",
     "version": "2.10.4.0",
     "repo": "https://raw.githubusercontent.com/marzent/IINACT/main/repo.json",
     "projectRoot": "./IINACT"
-  },
-  {
-    "name": "LaciSynchroni",
-    "version": "2.0.20.0",
-    "repo": "https://raw.githubusercontent.com/LaciSynchroni/repo/main/plogonmaster.json",
-    "projectRoot": "./LaciSynchroni"
-  },
-  {
-    "name": "LazyLoot",
-    "version": "5.4.0.0",
-    "repo": "https://puni.sh/api/plugins",
-    "projectRoot": "./LazyLoot"
   },
   {
     "name": "Lifestream",
@@ -163,10 +112,10 @@
     "projectRoot": "./LMeter"
   },
   {
-    "name": "Loci",
-    "version": "0.1.3.13",
-    "repo": "https://raw.githubusercontent.com/CordeliaMist/Loci/main/repo.json",
-    "projectRoot": "./Loci"
+    "name": "MarauderMap",
+    "version": "0.0.0.0",
+    "repo": "https://raw.githubusercontent.com/Sowce/whodis/refs/heads/master/pluginmaster.json",
+    "projectRoot": "./SamplePlugin"
   },
   {
     "name": "Marketbuddy",
@@ -176,28 +125,10 @@
     "git": "https://github.com/PunishXIV/Marketbuddy"
   },
   {
-    "name": "Meddle.Plugin",
-    "version": "0.1.58.1",
-    "repo": "https://raw.githubusercontent.com/PassiveModding/Meddle/main/repo.json",
-    "projectRoot": "./Meddle/Meddle.Plugin"
-  },
-  {
-    "name": "NecroLens",
-    "version": "1.0.8.12",
-    "repo": "https://puni.sh/api/repository/jukka",
-    "projectRoot": "./NecroLens"
-  },
-  {
     "name": "NoClippy",
     "version": "0.5.0.24",
     "repo": "https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json",
     "projectRoot": "."
-  },
-  {
-    "name": "NOTED",
-    "version": "1.8.0.0",
-    "repo": "d17",
-    "projectRoot": "./NOTED"
   },
   {
     "name": "Orbwalker",
@@ -209,13 +140,8 @@
     "name": "Palantir",
     "version": "0.0.0.10",
     "repo": "https://puni.sh/api/plugins",
-    "projectRoot": "./Palantir.Client"
-  },
-  {
-    "name": "PandorasBox",
-    "version": "1.7.0.6",
-    "repo": "https://puni.sh/api/plugins",
-    "projectRoot": "./PandorasBox"
+    "projectRoot": "./Palantir.Client",
+    "full": true
   },
   {
     "name": "Penumbra",
@@ -223,12 +149,6 @@
     "repo": "https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json",
     "projectRoot": "./Penumbra",
     "branch": "stable"
-  },
-  {
-    "name": "PortraitStealer",
-    "version": "0.0.0.6",
-    "repo": "https://raw.githubusercontent.com/BeSlightly/PortraitStealer2/main/repo.json",
-    "projectRoot": "./PortraitStealer"
   },
   {
     "name": "ReAction",
@@ -240,13 +160,8 @@
     "name": "Saucy",
     "version": "2.2.1.1",
     "repo": "https://puni.sh/api/plugins",
-    "projectRoot": "./Saucy"
-  },
-  {
-    "name": "SilenceNoMore",
-    "version": "1.4.0.1",
-    "repo": "https://puni.sh/api/repository/glyceri",
-    "projectRoot": "./SilenceNoMore"
+    "projectRoot": "./Saucy",
+    "full": true
   },
   {
     "name": "SimpleHeels",
@@ -271,7 +186,8 @@
     "version": "1.2.3.15",
     "repo": "https://puni.sh/api/repository/veyn",
     "git": "https://github.com/awgil/ffxiv_navmesh",
-    "projectRoot": "./vnavmesh"
+    "projectRoot": "./vnavmesh",
+    "full": true
   },
   {
     "name": "Visibility",
@@ -283,7 +199,15 @@
     "name": "visland",
     "version": "0.0.0.153",
     "repo": "https://puni.sh/api/repository/veyn",
-    "projectRoot": "./ffxiv_visland"
+    "projectRoot": "./ffxiv_visland",
+    "full": true
+  },
+  {
+    "name": "WahTools",
+    "version": "0.0.0.0",
+    "repo": "https://puni.sh/api/repository/wah",
+    "projectRoot": "./WahTools",
+    "full": true
   },
   {
     "name": "YesAlready",
