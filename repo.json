@@ -19,25 +19,6 @@
     "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/AntiAfkKick/master/AntiAfkKick-Dalamud/images/icon.png"
   },
   {
-    "Author": "kawaii, NightmareXIV",
-    "Name": "AutoRetainer [Bees]",
-    "Punchline": "Collect and assign ventures to your retainers from the comfort of your bed.",
-    "Description": "Collect and assign ventures to your retainers from the comfort of your bed.",
-    "Tags": [],
-    "InternalName": "AutoRetainer",
-    "RepoUrl": "https://github.com/PunishXIV/AutoRetainer",
-    "DownloadCount": 69696969,
-    "LastUpdate": 1795644191,
-    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/AutoRetainer.zip",
-    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/AutoRetainer.zip",
-    "AssemblyVersion": "4.6.2.27",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- Added \"Only deliver non-gear items\" setting under \"Deliver eligible items into Armoire when in Multi Mode\"",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/24"
-  },
-  {
     "Author": "UnknownX",
     "Name": "Cammy [Bees]",
     "Punchline": "A simple editor for the game's camera settings",
@@ -155,43 +136,6 @@
     "FeedbackWebhook": null,
     "_isDip17Plugin": true,
     "_Dip17Channel": "testing-live"
-  },
-  {
-    "Author": "The Combat Reborn Team",
-    "Name": "GatherBuddy Reborn [Bees]",
-    "InternalName": "GatherBuddyReborn",
-    "Description": "Adds commands that find gathering nodes, fish and their locations by item name, and a UI that tracks special uptimes and weather. It can also gather the items on your lists automatically when those conditions are met. Automated gathering requires vnavmesh.",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "TestingDalamudApiLevel": 15,
-    "Tags": [
-      "Gathering",
-      "Fishing",
-      "Mining",
-      "Botany",
-      "Weather",
-      "Alarms",
-      "Automatic",
-      "Forager"
-    ],
-    "CategoryTags": [
-      "Jobs",
-      "Utility"
-    ],
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "IsTestingExclusive": false,
-    "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/GBR_Icon.png",
-    "Punchline": "Simplify Gathering and Fishing to the extreme.",
-    "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
-    "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/GatherBuddyReborn.zip",
-    "AssemblyVersion": "7.5.8.20",
-    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/GatherBuddyReborn.zip",
-    "Changelog": "## What's Changed\r\n* MInor UI fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/698\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.19...7.5.8.20",
-    "DownloadCount": 69696969
   },
   {
     "Author": "Ottermandias",
@@ -389,33 +333,6 @@
     "_Dip17Channel": "testing-live"
   },
   {
-    "Author": "Ice",
-    "Name": "Ice's Cosmic Exploration (ICE) [Bees]",
-    "Punchline": "Welcome to, the dark side of, the MOOOON",
-    "Description": "The one-stop shop to your cosmic exploration needs! This plugin is meant to be a collective source of being able to grind out your gather and crafter relics, while also being able to help grind out the score to 500k on each class for that sleek black mech that you want ~.\n\n- Has the ability to re-roll missions for you until you get the desired one that you want to farm\n- Crafters can be fully automated with support of artisan. \n- Fisher can also be fully automated with the support of AutoHook and Navmesh\n- Botanist/Miner only need Navmesh, thanks to having gathering built in directly to the plugin <3. \n- Setup what items you want to buy from the shop for cosmocredits, or spend your planetary tokens on the cosmowheel of fortune!",
-    "Tags": [
-      "Gatherers"
-    ],
-    "InternalName": "ICE",
-    "RepoUrl": "https://github.com/LeontopodiumNivale14/Ices-Cosmic-Exploration",
-    "DownloadCount": 69696969,
-    "LastUpdate": 1795218640,
-    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/ICE.zip",
-    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/ICE.zip",
-    "AssemblyVersion": "1.0.0.7",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- Added some event ipc things per request (hopefully they work)\n- Last major update before I just rework the whole plugin. ",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/70",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/70/image-48mo2sqihqq.png",
-      "https://s3.puni.sh/media/plugin/70/image-qvicotsqoah.png",
-      "https://s3.puni.sh/media/plugin/70/image-n7yejk60hc.png",
-      "https://s3.puni.sh/media/plugin/70/image-tnps9neyhx.png"
-    ]
-  },
-  {
     "Author": "Usagi",
     "Name": "IINACT [Bees]",
     "InternalName": "IINACT",
@@ -566,30 +483,6 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/12"
   },
   {
-    "Author": "kawaii, Ice",
-    "Name": "Palantir [Bees]",
-    "Punchline": "Lost in a deep dungeon with nothing but dry bread and water?",
-    "Description": "Palantir is a spiritual successor to PalacePal, the popular deep dungeon trap ESP plugin created by Liza Carvelli. It reveals the locations of previously recorded traps and Accursed Hoards from a crowdsourced database.",
-    "Tags": [
-      "deep dungeon",
-      "palace of the dead",
-      "heaven-on-high",
-      "eureka orthos",
-      "pilgrim's traverse"
-    ],
-    "InternalName": "Palantir",
-    "RepoUrl": "https://github.com/PunishXIV/Palantir",
-    "DownloadCount": 69696969,
-    "LastUpdate": 1794057617,
-    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/Palantir.zip",
-    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/Palantir.zip",
-    "AssemblyVersion": "0.0.0.10",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "IPC for bossmod",
-    "IconUrl": "https://puni.sh/api/plugins/icon/169"
-  },
-  {
     "Author": "Ottermandias, Nylfae, Adam, Wintermute",
     "Name": "Penumbra [Bees]",
     "Punchline": "Runtime mod loader and manager.",
@@ -673,24 +566,6 @@
     "SupportsProfiles": true
   },
   {
-    "Author": "veyn, croizat",
-    "Name": "V(ery) Island [Bees]",
-    "Punchline": "Automate island sanctuary activities",
-    "Description": "Automate gathering, workshop assignments, etc.",
-    "Tags": [],
-    "InternalName": "visland",
-    "RepoUrl": "https://github.com/awgil/ffxiv_visland",
-    "DownloadCount": 69696969,
-    "LastUpdate": 1794757512,
-    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/visland.zip",
-    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/visland.zip",
-    "AssemblyVersion": "0.0.0.153",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "",
-    "IconUrl": "https://puni.sh/api/plugins/icon/28"
-  },
-  {
     "Author": "MidoriKami",
     "Name": "VanillaPlus [Bees]",
     "Punchline": "A collection of various game modifications",
@@ -757,25 +632,6 @@
     "FeedbackWebhook": null,
     "_isDip17Plugin": true,
     "_Dip17Channel": "testing-live"
-  },
-  {
-    "Author": "veyn, xan_0",
-    "Name": "vnavmesh [Bees]",
-    "Punchline": "Move around!",
-    "Description": "Utility to automatically move the character around in the world, skilfully avoiding any obstacles.",
-    "Tags": [],
-    "InternalName": "vnavmesh",
-    "RepoUrl": null,
-    "DownloadCount": 69696969,
-    "LastUpdate": 1793814366,
-    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/vnavmesh.zip",
-    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/vnavmesh.zip",
-    "AssemblyVersion": "1.2.3.15",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "",
-    "TestingDalamudApiLevel": "13",
-    "IconUrl": "https://puni.sh/api/plugins/icon/48"
   },
   {
     "Author": "keifufu",

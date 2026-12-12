@@ -87,13 +87,6 @@
     "projectRoot": "."
   },
   {
-    "name": "ICE",
-    "version": "1.0.0.7",
-    "repo": "https://puni.sh/api/repository/ice",
-    "projectRoot": "./ICE",
-    "full": true
-  },
-  {
     "name": "IINACT",
     "version": "2.10.4.0",
     "repo": "https://raw.githubusercontent.com/marzent/IINACT/main/repo.json",
