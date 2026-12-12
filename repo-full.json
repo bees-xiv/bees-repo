@@ -49,15 +49,16 @@
     "InternalName": "AutoRetainer",
     "RepoUrl": "https://github.com/PunishXIV/AutoRetainer",
     "DownloadCount": 69696969,
-    "LastUpdate": 1795644191,
+    "LastUpdate": 1796535963,
     "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/AutoRetainer.zip",
     "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/AutoRetainer.zip",
-    "AssemblyVersion": "4.6.2.27",
+    "AssemblyVersion": "4.6.2.31",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Added \"Only deliver non-gear items\" setting under \"Deliver eligible items into Armoire when in Multi Mode\"",
+    "Changelog": "- Added \"Don't disable other plugins during Multi Mode\" checkbox",
     "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/24"
+    "IconUrl": "https://puni.sh/api/plugins/icon/24",
+    "Full": true
   },
   {
     "Author": "veyn, xan_0",
@@ -238,7 +239,8 @@
     "AssemblyVersion": "7.5.8.20",
     "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/GatherBuddyReborn.zip",
     "Changelog": "## What's Changed\r\n* MInor UI fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/698\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.19...7.5.8.20",
-    "DownloadCount": 69696969
+    "DownloadCount": 69696969,
+    "Full": true
   },
   {
     "Author": "Ottermandias",
@@ -607,7 +609,8 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "IPC for bossmod",
-    "IconUrl": "https://puni.sh/api/plugins/icon/169"
+    "IconUrl": "https://puni.sh/api/plugins/icon/169",
+    "Full": true
   },
   {
     "Author": "Ottermandias, Nylfae, Adam, Wintermute",
@@ -731,7 +734,8 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "",
-    "IconUrl": "https://puni.sh/api/plugins/icon/28"
+    "IconUrl": "https://puni.sh/api/plugins/icon/28",
+    "Full": true
   },
   {
     "Author": "MidoriKami",
@@ -818,7 +822,8 @@
     "DalamudApiLevel": "15",
     "Changelog": "",
     "TestingDalamudApiLevel": "13",
-    "IconUrl": "https://puni.sh/api/plugins/icon/48"
+    "IconUrl": "https://puni.sh/api/plugins/icon/48",
+    "Full": true
   },
   {
     "Author": "wah",
