@@ -21,7 +21,7 @@
   },
   {
     "name": "BossMod",
-    "version": "7.5.8.24",
+    "version": "7.5.8.26",
     "repo": "https://puni.sh/api/repository/veyn",
     "projectRoot": "./BossMod",
     "publish": true,
@@ -47,13 +47,13 @@
   },
   {
     "name": "DailyDuty",
-    "version": "6.0.5.3",
+    "version": "6.1.1.4",
     "repo": "d17",
     "projectRoot": "./DailyDuty"
   },
   {
     "name": "GatherBuddyReborn",
-    "version": "7.5.8.20",
+    "version": "7.5.8.21",
     "repo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
     "projectRoot": "./GatherBuddy",
     "csprojName": "GatherBuddy",
@@ -151,7 +151,7 @@
   },
   {
     "name": "Saucy",
-    "version": "2.2.1.3",
+    "version": "2.2.3.0",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./Saucy",
     "full": true
@@ -197,7 +197,7 @@
   },
   {
     "name": "WahTools",
-    "version": "20.0.0.92",
+    "version": "20.0.0.94",
     "repo": "https://puni.sh/api/repository/wah",
     "projectRoot": "./WahTools",
     "full": true
