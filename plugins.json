@@ -53,7 +53,7 @@
   },
   {
     "name": "GatherBuddyReborn",
-    "version": "7.5.8.21",
+    "version": "7.5.8.25",
     "repo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
     "projectRoot": "./GatherBuddy",
     "csprojName": "GatherBuddy",
@@ -94,7 +94,7 @@
   },
   {
     "name": "Lifestream",
-    "version": "2.6.1.8",
+    "version": "2.6.1.10",
     "repo": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json",
     "projectRoot": "./Lifestream"
   },
@@ -197,7 +197,7 @@
   },
   {
     "name": "WahTools",
-    "version": "20.0.0.94",
+    "version": "20.0.0.95",
     "repo": "https://puni.sh/api/repository/wah",
     "projectRoot": "./WahTools",
     "full": true
