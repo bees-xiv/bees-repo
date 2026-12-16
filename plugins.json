@@ -47,7 +47,7 @@
   },
   {
     "name": "DailyDuty",
-    "version": "6.1.1.4",
+    "version": "6.1.1.9",
     "repo": "d17",
     "projectRoot": "./DailyDuty"
   },
@@ -151,7 +151,7 @@
   },
   {
     "name": "Saucy",
-    "version": "2.2.3.1",
+    "version": "2.2.3.2",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./Saucy",
     "full": true
@@ -204,7 +204,7 @@
   },
   {
     "name": "YesAlready",
-    "version": "1.15.8.0",
+    "version": "1.15.9.0",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./YesAlready"
   },
