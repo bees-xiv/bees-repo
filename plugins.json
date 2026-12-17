@@ -21,7 +21,7 @@
   },
   {
     "name": "BossMod",
-    "version": "7.5.8.26",
+    "version": "7.5.8.28",
     "repo": "https://puni.sh/api/repository/veyn",
     "projectRoot": "./BossMod",
     "publish": true,
@@ -151,7 +151,7 @@
   },
   {
     "name": "Saucy",
-    "version": "2.2.3.2",
+    "version": "2.2.3.3",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./Saucy",
     "full": true
