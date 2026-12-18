@@ -21,7 +21,7 @@
   },
   {
     "name": "BossMod",
-    "version": "7.5.8.28",
+    "version": "7.5.8.29",
     "repo": "https://puni.sh/api/repository/veyn",
     "projectRoot": "./BossMod",
     "publish": true,
