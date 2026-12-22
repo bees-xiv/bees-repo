@@ -236,9 +236,9 @@
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/GatherBuddyReborn.zip",
-    "AssemblyVersion": "7.5.8.28",
+    "AssemblyVersion": "7.5.8.29",
     "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/GatherBuddyReborn.zip",
-    "Changelog": "## What's Changed\r\n* ja.json by @KouGithub2022 in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/709\r\n\r\n## New Contributors\r\n* @KouGithub2022 made their first contribution in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/709\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.27...7.5.8.28",
+    "Changelog": "## What's Changed\r\n* Update ja.json by @KouGithub2022 in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/710\r\n* Hotfix for loading issue by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/711\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.28...7.5.8.29",
     "DownloadCount": 69696969,
     "Full": true
   },
