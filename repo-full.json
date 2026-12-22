@@ -52,7 +52,7 @@
     "LastUpdate": 1797212097,
     "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/AutoRetainer.zip",
     "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/AutoRetainer.zip",
-    "AssemblyVersion": "4.6.2.37",
+    "AssemblyVersion": "4.6.2.27",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "- Withdraw items IPC",
