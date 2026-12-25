@@ -197,7 +197,7 @@
   },
   {
     "name": "WahTools",
-    "version": "0.0.0.0",
+    "version": "20.0.0.101",
     "repo": "https://puni.sh/api/repository/wah",
     "repoBundle": "https://git.wahapp.com/api/v1/repos/wah/WahTools/archive/main.bundle",
     "projectRoot": "./WahTools",
