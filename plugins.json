@@ -7,7 +7,7 @@
   },
   {
     "name": "Artisan",
-    "version": "5.0.4.0",
+    "version": "5.0.5.0",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./Artisan",
     "full": true
@@ -68,7 +68,7 @@
   },
   {
     "name": "HaselDebug",
-    "version": "1.76.4.0",
+    "version": "1.76.5.0",
     "repo": "https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json",
     "projectRoot": "./HaselDebug",
     "noVersionFlags": true
@@ -151,7 +151,7 @@
   },
   {
     "name": "Saucy",
-    "version": "2.2.4.0",
+    "version": "2.3.0.0",
     "repo": "https://puni.sh/api/plugins",
     "projectRoot": "./Saucy",
     "full": true
@@ -170,7 +170,7 @@
   },
   {
     "name": "VanillaPlus",
-    "version": "1.4.7.5",
+    "version": "1.4.7.6",
     "repo": "d17",
     "projectRoot": "./VanillaPlus"
   },
@@ -197,7 +197,7 @@
   },
   {
     "name": "WahTools",
-    "version": "20.0.0.101",
+    "version": "20.0.0.126",
     "repo": "https://puni.sh/api/repository/wah",
     "repoBundle": "https://git.wahapp.com/api/v1/repos/wah/WahTools/archive/main.bundle",
     "projectRoot": "./WahTools",
