@@ -182,14 +182,6 @@
     "projectRoot": "./VanillaPlus"
   },
   {
-    "name": "vnavmesh",
-    "version": "1.2.3.15",
-    "repo": "https://puni.sh/api/repository/veyn",
-    "git": "https://github.com/awgil/ffxiv_navmesh",
-    "projectRoot": "./vnavmesh",
-    "full": true
-  },
-  {
     "name": "Visibility",
     "version": "1.1.9.6",
     "repo": "d17",
