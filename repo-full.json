@@ -236,9 +236,9 @@
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/GatherBuddyReborn.zip",
-    "AssemblyVersion": "7.5.8.31",
+    "AssemblyVersion": "7.5.8.32",
     "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/GatherBuddyReborn.zip",
-    "Changelog": "## What's Changed\r\n* Fix for gather log marking by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/714\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.30...7.5.8.31",
+    "Changelog": "## What's Changed\r\n* RBMT update to fix text scaling by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/715\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.31...7.5.8.32",
     "DownloadCount": 69696969,
     "Full": true
   },
@@ -827,26 +827,6 @@
     "FeedbackWebhook": null,
     "_isDip17Plugin": true,
     "_Dip17Channel": "testing-live"
-  },
-  {
-    "Author": "veyn, xan_0",
-    "Name": "vnavmesh [Bees]",
-    "Punchline": "Move around!",
-    "Description": "Utility to automatically move the character around in the world, skilfully avoiding any obstacles.",
-    "Tags": [],
-    "InternalName": "vnavmesh",
-    "RepoUrl": null,
-    "DownloadCount": 69696969,
-    "LastUpdate": 1793814366,
-    "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/vnavmesh.zip",
-    "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/vnavmesh.zip",
-    "AssemblyVersion": "1.2.3.15",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "",
-    "TestingDalamudApiLevel": "13",
-    "IconUrl": "https://puni.sh/api/plugins/icon/48",
-    "Full": true
   },
   {
     "Author": "wah",
