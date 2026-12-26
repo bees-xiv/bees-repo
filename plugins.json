@@ -105,6 +105,13 @@
     "projectRoot": "./LMeter"
   },
   {
+    "name": "MappingTheRealm",
+    "version": "0.0.0.0",
+    "repo": "https://puni.sh/api/plugins",
+    "projectRoot": "./MappingTheRealm",
+    "full": true
+  },
+  {
     "name": "MarauderMap",
     "version": "0.0.22.17",
     "repo": "https://raw.githubusercontent.com/Sowce/whodis/refs/heads/master/pluginmaster.json",
